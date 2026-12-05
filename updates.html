@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recruitment Updates | Campus Placement Cell</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Campus Placement Cell</a>
+    <button type="button" id="menuButton" aria-expanded="false" aria-controls="menu">&#9776; Menu</button>
+    <nav id="menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <div class="dropdown">
+        <button type="button" id="dropButton" aria-expanded="false">Placements &#9662;</button>
+        <div class="dropdown-list" id="dropList">
+          <a href="updates.html" class="active" aria-current="page">Recruitment Updates</a>
+          <a href="faqs.html">Eligibility &amp; FAQs</a>
+        </div>
+      </div>
+      <a href="training.html">Training</a>
+      <a href="tools.html">Student Tools</a>
+      <a href="contact.html">Contact</a>
+      <button type="button" id="themeButton">Light mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Recruitment Updates</h1>
+    <p class="note">Sample data for demonstration. These are not real companies or drives.</p>
+    <div class="filters">
+      <div>
+        <label for="driveSearch">Search company or role</label>
+        <input type="search" id="driveSearch" placeholder="Type to search">
+      </div>
+      <div>
+        <label for="driveType">Type</label>
+        <select id="driveType">
+          <option value="all">All types</option>
+          <option value="Job">Job</option>
+          <option value="Internship">Internship</option>
+        </select>
+      </div>
+      <div>
+        <label for="driveSort">Sort by</label>
+        <select id="driveSort">
+          <option value="date">Drive date</option>
+          <option value="company">Company name</option>
+        </select>
+      </div>
+      <label class="check"><input type="checkbox" id="savedOnly"> Show saved only</label>
+    </div>
+    <p id="driveCount" role="status"></p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Company</th><th>Role</th><th>Type</th><th>Drive date</th><th>Eligibility</th><th>Save</th></tr>
+        </thead>
+        <tbody id="driveRows"></tbody>
+      </table>
+    </div>
+
+    <h2>Notices</h2>
+    <ul>
+      <li>Carry your college ID card to every drive.</li>
+      <li>Keep an updated copy of your resume ready.</li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>Campus Placement Cell &middot; Student project website &middot; All data shown is sample data.</p>
+  </footer>
+  <button type="button" id="topButton" aria-label="Back to top" hidden>&#8593;</button>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/features.js"></script>
+</body>
+</html>

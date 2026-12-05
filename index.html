@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Campus Placement Cell</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Campus Placement Cell</a>
+    <button type="button" id="menuButton" aria-expanded="false" aria-controls="menu">&#9776; Menu</button>
+    <nav id="menu">
+      <a href="index.html" class="active" aria-current="page">Home</a>
+      <a href="about.html">About</a>
+      <div class="dropdown">
+        <button type="button" id="dropButton" aria-expanded="false">Placements &#9662;</button>
+        <div class="dropdown-list" id="dropList">
+          <a href="updates.html">Recruitment Updates</a>
+          <a href="faqs.html">Eligibility &amp; FAQs</a>
+        </div>
+      </div>
+      <a href="training.html">Training</a>
+      <a href="tools.html">Student Tools</a>
+      <a href="contact.html">Contact</a>
+      <button type="button" id="themeButton">Light mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Your Career, Our Priority</h1>
+      <p>Placement drives, training resources and eligibility details in one place.</p>
+      <a class="btn" href="updates.html">View Placement Drives</a>
+      <a class="btn btn-light" href="training.html">Explore Resources</a>
+    </section>
+
+    <section class="countdown" aria-live="polite">
+      <h2>Next Drive <span id="nextName"></span></h2>
+      <div class="timer">
+        <div><strong id="days">0</strong><span>Days</span></div>
+        <div><strong id="hours">0</strong><span>Hours</span></div>
+        <div><strong id="minutes">0</strong><span>Minutes</span></div>
+        <div><strong id="seconds">0</strong><span>Seconds</span></div>
+      </div>
+    </section>
+
+    <h2>Sample Highlights</h2>
+    <section class="stats">
+      <div class="card"><strong class="count" data-target="3">3</strong><span>Sample drives</span></div>
+      <div class="card"><strong class="count" data-target="3">3</strong><span>Training areas</span></div>
+      <div class="card"><strong class="count" data-target="5">5</strong><span>FAQs answered</span></div>
+    </section>
+
+    <h2>Placement at a Glance</h2>
+    <section class="cards">
+      <a class="card" href="updates.html">
+        <h3>Recruitment Drives</h3>
+        <p>Company drives, dates and notices.</p>
+      </a>
+      <a class="card" href="training.html">
+        <h3>Training Resources</h3>
+        <p>Resume, interview and aptitude preparation.</p>
+      </a>
+      <a class="card" href="faqs.html">
+        <h3>Eligibility Details</h3>
+        <p>Criteria, process and common questions.</p>
+      </a>
+      <a class="card" href="contact.html">
+        <h3>Student Support</h3>
+        <p>Send your query to the placement team.</p>
+      </a>
+    </section>
+
+    <h2>Gallery</h2>
+    <section class="gallery">
+      <figure>
+        <img src="images/seminar.svg" alt="Illustration of a speaker presenting to students">
+        <figcaption>Pre-placement talk</figcaption>
+      </figure>
+      <figure>
+        <img src="images/interview.svg" alt="Illustration of two people in an interview">
+        <figcaption>Mock interview</figcaption>
+      </figure>
+      <figure>
+        <img src="images/workshop.svg" alt="Illustration of a laptop with a bar chart">
+        <figcaption>Aptitude workshop</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer>
+    <p>Campus Placement Cell &middot; Student project website &middot; All data shown is sample data.</p>
+  </footer>
+  <button type="button" id="topButton" aria-label="Back to top" hidden>&#8593;</button>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/features.js"></script>
+</body>
+</html>

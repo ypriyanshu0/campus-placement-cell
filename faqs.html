@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eligibility and FAQs | Campus Placement Cell</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Campus Placement Cell</a>
+    <button type="button" id="menuButton" aria-expanded="false" aria-controls="menu">&#9776; Menu</button>
+    <nav id="menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <div class="dropdown">
+        <button type="button" id="dropButton" aria-expanded="false">Placements &#9662;</button>
+        <div class="dropdown-list" id="dropList">
+          <a href="updates.html">Recruitment Updates</a>
+          <a href="faqs.html" class="active" aria-current="page">Eligibility &amp; FAQs</a>
+        </div>
+      </div>
+      <a href="training.html">Training</a>
+      <a href="tools.html">Student Tools</a>
+      <a href="contact.html">Contact</a>
+      <button type="button" id="themeButton">Light mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Eligibility &amp; FAQs</h1>
+    <h2>General Eligibility (sample)</h2>
+    <ul>
+      <li>Final-year students of eligible branches</li>
+      <li>Minimum marks as stated by the company</li>
+      <li>Valid college ID card</li>
+    </ul>
+
+    <h2>Frequently Asked Questions</h2>
+    <label for="faqSearch">Search questions</label>
+    <input type="search" id="faqSearch" placeholder="Type a word, for example: drive">
+    <div class="faq">
+      <button type="button" class="faq-question" aria-expanded="false">Who can apply for campus placements?</button>
+      <div class="faq-answer" hidden><p>It depends on each company. Read the eligibility in the drive notice.</p></div>
+    </div>
+    <div class="faq">
+      <button type="button" class="faq-question" aria-expanded="false">What is the placement process?</button>
+      <div class="faq-answer" hidden><p>Read the notice, check eligibility, register, then attend the tests and interviews.</p></div>
+    </div>
+    <div class="faq">
+      <button type="button" class="faq-question" aria-expanded="false">When are placement drives conducted?</button>
+      <div class="faq-answer" hidden><p>Dates are listed on the Recruitment Updates page.</p></div>
+    </div>
+    <div class="faq">
+      <button type="button" class="faq-question" aria-expanded="false">What should I carry to a drive?</button>
+      <div class="faq-answer" hidden><p>Carry your college ID card and copies of your resume.</p></div>
+    </div>
+    <div class="faq">
+      <button type="button" class="faq-question" aria-expanded="false">How can I contact the placement team?</button>
+      <div class="faq-answer" hidden><p>Use the form on the Contact page. In this demo, nothing is sent.</p></div>
+    </div>
+    <p id="noResult" hidden>No matching question found.</p>
+  </main>
+
+  <footer>
+    <p>Campus Placement Cell &middot; Student project website &middot; All data shown is sample data.</p>
+  </footer>
+  <button type="button" id="topButton" aria-label="Back to top" hidden>&#8593;</button>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/features.js"></script>
+</body>
+</html>

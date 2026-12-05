@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Training and Resources | Campus Placement Cell</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Campus Placement Cell</a>
+    <button type="button" id="menuButton" aria-expanded="false" aria-controls="menu">&#9776; Menu</button>
+    <nav id="menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <div class="dropdown">
+        <button type="button" id="dropButton" aria-expanded="false">Placements &#9662;</button>
+        <div class="dropdown-list" id="dropList">
+          <a href="updates.html">Recruitment Updates</a>
+          <a href="faqs.html">Eligibility &amp; FAQs</a>
+        </div>
+      </div>
+      <a href="training.html" class="active" aria-current="page">Training</a>
+      <a href="tools.html">Student Tools</a>
+      <a href="contact.html">Contact</a>
+      <button type="button" id="themeButton">Light mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Training &amp; Resources</h1>
+    <section class="cards three">
+      <article class="card">
+        <h2>Resume</h2>
+        <ul><li>Keep it to one page</li><li>List projects and skills</li><li>Check spelling</li></ul>
+      </article>
+      <article class="card">
+        <h2>Interview</h2>
+        <ul><li>Practise your introduction</li><li>Revise your projects</li><li>Reach early</li></ul>
+      </article>
+      <article class="card">
+        <h2>Aptitude</h2>
+        <ul><li>Practise daily</li><li>Time your mock tests</li><li>Review mistakes</li></ul>
+      </article>
+    </section>
+
+    <h2>Useful Links</h2>
+    <ul>
+      <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development" target="_blank" rel="noopener">MDN: Learn web development</a></li>
+      <li><a href="https://web.dev/learn" target="_blank" rel="noopener">web.dev: Learn</a></li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>Campus Placement Cell &middot; Student project website &middot; All data shown is sample data.</p>
+  </footer>
+  <button type="button" id="topButton" aria-label="Back to top" hidden>&#8593;</button>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/features.js"></script>
+</body>
+</html>

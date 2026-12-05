@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Campus Placement Cell</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Campus Placement Cell</a>
+    <button type="button" id="menuButton" aria-expanded="false" aria-controls="menu">&#9776; Menu</button>
+    <nav id="menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <div class="dropdown">
+        <button type="button" id="dropButton" aria-expanded="false">Placements &#9662;</button>
+        <div class="dropdown-list" id="dropList">
+          <a href="updates.html">Recruitment Updates</a>
+          <a href="faqs.html">Eligibility &amp; FAQs</a>
+        </div>
+      </div>
+      <a href="training.html">Training</a>
+      <a href="tools.html">Student Tools</a>
+      <a href="contact.html" class="active" aria-current="page">Contact</a>
+      <button type="button" id="themeButton">Light mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Contact the Placement Cell</h1>
+    <p>Room, phone and email: add your college's details here.</p>
+    <p class="note">Demo form: your details are checked in the browser and are not sent anywhere.</p>
+
+    <form id="inquiryForm" novalidate>
+      <label for="name">Name</label>
+      <input type="text" id="name" autocomplete="name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" autocomplete="email" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" rows="5" maxlength="300" required></textarea>
+
+      <p id="charCount">0 / 300 characters</p>
+      <p id="formStatus" role="status"></p>
+      <button type="submit" class="btn">Send Inquiry</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>Campus Placement Cell &middot; Student project website &middot; All data shown is sample data.</p>
+  </footer>
+  <button type="button" id="topButton" aria-label="Back to top" hidden>&#8593;</button>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/features.js"></script>
+</body>
+</html>
